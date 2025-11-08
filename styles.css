@@ -1,0 +1,59 @@
+body {
+  background-color: #121212;
+}
+.carousel {
+  margin: 100px auto;
+  width: 90%;
+  display: flex;
+  overflow-x: auto;
+  gap: 1em;
+}
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  animation: spin 30s linear infinite;
+  padding-right: 0.7em;
+}
+.carousel:hover .group {
+  animation-play-state: paused;
+}
+.card {
+  flex: 0 0 7em;
+  height: 7em;
+  background-color: #1e1e1e;
+  border-radius: 0.2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  padding: 1em;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  border: 1px solid transparent;
+}
+.card:hover {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+.card img {
+  height: 60px;
+  width: 60px;
+}
+.card span {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: white;
+}
+@keyframes spin {
+  from {
+    translate: 0;
+  }
+  to {
+    translate: -100%;
+  }
+}
